@@ -1,0 +1,178 @@
+[
+  {
+    "fullName": "Vaibhav Khurana",
+    "username": "vaibhav",
+    "email": "kvbhav2005@gmail.com",
+    "phone": "9643106306",
+    "password": "kvbhav2005",
+    "address": "Patel Nagar"
+  },
+  {
+    "fullName": "Bhavna Verma",
+    "username": "bhavna",
+    "email": "bhavnaverma165@gmail.com",
+    "phone": "9310832857",
+    "password": "bhavna123",
+    "address": "Nirman Vihar"
+  },
+  {
+    "fullName": "Sarvam Sardana",
+    "username": "sarvam",
+    "email": "sarvam@gmail.com",
+    "phone": "9299675432",
+    "password": "sarvam123",
+    "address": "Patel Nagar"
+  },
+  {
+    "fullName": "Bakul Sardana",
+    "username": "bakul",
+    "email": "bakul@gmail.com",
+    "phone": "9299685645",
+    "password": "bakul123",
+    "address": "Patel Nagar"
+  },
+  {
+    "fullName": "Kanav Mahajan",
+    "username": "kanav",
+    "email": "kanav@gmail.com",
+    "phone": "9876546535",
+    "password": "kanav123",
+    "address": "West Patel Nagar"
+  },
+  {
+    "fullName": "Bhavay Virmani",
+    "username": "bhavay",
+    "email": "bhavay@gmail.com",
+    "phone": "9835462739",
+    "password": "bhavay123",
+    "address": "Nirman Vihar"
+  },
+  {
+    "fullName": "Anushka Khurana",
+    "username": "anushka",
+    "email": "anushka@gmail.com",
+    "phone": "8800287206",
+    "password": "anushka123",
+    "address": "Patel Nagar"
+  },
+  {
+    "fullName": "Vaibhav Khurana",
+    "username": "vaibhavk",
+    "email": "vaibhav@gmail.com",
+    "phone": "9876543211",
+    "password": "vaibhav1234",
+    "address": "Patel Nagar"
+  },
+  {
+    "fullName": "Akshat Kamra",
+    "username": "akshat",
+    "email": "akshat@gmail.com",
+    "phone": "9874625373",
+    "password": "akshat123",
+    "address": "Rohini"
+  },
+  {
+    "fullName": "Keshav Gupta",
+    "username": "keshav",
+    "email": "keshav@gmail.com",
+    "phone": "9674573766",
+    "password": "keshav123",
+    "address": "Mehrauli "
+  },
+  {
+    "fullName": "Amaan Qureshi",
+    "username": "amaan",
+    "email": "amaan@gmail.com",
+    "phone": "9745367486",
+    "password": "amaan123",
+    "address": "Chawdi Bazaar"
+  },
+  {
+    "fullName": "Vansh Sehrawat ",
+    "username": "vansh",
+    "email": "vansh@gmail.com",
+    "phone": "9654737847",
+    "password": "vansh123",
+    "address": "Janakpuri"
+  },
+  {
+    "fullName": "Harshit Rawat",
+    "username": "harshit",
+    "email": "harshit@gmail.com",
+    "phone": "9928373864",
+    "password": "harshit123",
+    "address": "Burari"
+  },
+  {
+    "fullName": "Abhinay Rawat",
+    "username": "abhinay",
+    "email": "abhinay@gmail.com",
+    "phone": "9654768388",
+    "password": "abhinay123",
+    "address": "Burari"
+  },
+  {
+    "fullName": "Amisha Rawat",
+    "username": "amisha",
+    "email": "amisha@gmail.com",
+    "phone": "9676384786",
+    "password": "amisha123",
+    "address": "Shastri Nagar"
+  },
+  {
+    "fullName": "Bharat Batra",
+    "username": "bharat",
+    "email": "bharat@gmail.com",
+    "phone": "9875664356",
+    "password": "bharat123",
+    "address": "Krishna Nagar"
+  },
+  {
+    "fullName": "Jeevesh Thakur",
+    "username": "jeevesh",
+    "email": "jeevesh@gmail.com",
+    "phone": "9765437453",
+    "password": "jeevesh123",
+    "address": "Karol Bagh"
+  },
+  {
+    "fullName": "Alisha Gambir",
+    "username": "alisha",
+    "email": "alisha@gmail.com",
+    "phone": "9876543211",
+    "password": "alisha123",
+    "address": "Greater Kailash"
+  },
+  {
+    "fullName": "Nirmal Virmani",
+    "username": "nirmal",
+    "email": "nirmal@gmail.com",
+    "phone": "9764756374",
+    "password": "123",
+    "address": "Nirman Vihar"
+  },
+  {
+    "fullName": "Kanchan Khurana",
+    "username": "kanchan",
+    "email": "kanchan@gmail.com",
+    "phone": "9238473847",
+    "password": "kanchan123",
+    "address": "Patel Nagar"
+  },
+  {
+    "fullName": "Test Person",
+    "username": "test",
+    "email": "test@gmail.com",
+    "phone": "9643106306",
+    "password": "Abc123",
+    "address": "Somewhere On Earth"
+  },
+  {
+    "fullName": "Shahrukh Khan",
+    "username": "srk",
+    "email": "srk@gmail.com",
+    "phone": "9645326589",
+    "password": "Srk123",
+    "address": "Mannat Haveli"
+  }
+]
